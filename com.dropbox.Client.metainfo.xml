@@ -3,7 +3,7 @@
 <component type="desktop-application">
   <id>com.dropbox.Client.desktop</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://www.dropbox.com/terms</project_license>
 
   <categories>
     <category>Utility</category>
@@ -24,7 +24,6 @@
   <name xml:lang="zh_CN">Dropbox</name>
   <name xml:lang="zh_TW">Dropbox</name>
   <name>Dropbox</name>
-  <developer_name translate="no">Dropbox</developer_name>
   <developer id="dropbox.com">
     <name translate="no">Dropbox</name>
   </developer>
@@ -62,8 +61,11 @@
   </description>
 
   <releases>
+    <release version="282.4.9012" date="2026-12-08">
+      <description/>
+    </release>
     <release version="277.4.4974" date="2026-10-27">
-      <description></description>
+      <description/>
     </release>
     <release version="275.4.3565" date="2026-10-13">
       <description/>

@@ -1,7 +1,7 @@
 {
     "app-id": "com.dropbox.Client",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "dropbox-launcher",
     "tags": [
@@ -88,9 +88,9 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86_64-277.4.4974.tar.gz",
-                    "sha256": "2e454262081211f9333c5ea8df545aa6867cebd823d8907995facc87e8334122",
-                    "size": 91481600,
+                    "url": "https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86_64-282.4.9012.tar.gz",
+                    "sha256": "85caa447ea522d078547600497401d5882143c12659af202a1bd5d0dea6478dd",
+                    "size": 88975592,
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "html",
