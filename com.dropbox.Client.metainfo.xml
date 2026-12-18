@@ -355,6 +355,33 @@
     <content_attribute id="money-purchasing">intense</content_attribute>
   </content_rating>
 
+  <!--
+    Dropbox is an extra-data app, so the build cannot detect its translations.
+    Listed by hand from the locale data bundled in the client's
+    python-pypkg.zip (babel/localedata2). See issue #33.
+  -->
+  <languages>
+    <lang>da</lang>
+    <lang>de</lang>
+    <lang>es</lang>
+    <lang>fr</lang>
+    <lang>id</lang>
+    <lang>it</lang>
+    <lang>ja</lang>
+    <lang>ko</lang>
+    <lang>ms</lang>
+    <lang>nb</lang>
+    <lang>nl</lang>
+    <lang>pl</lang>
+    <lang>pt_BR</lang>
+    <lang>ru</lang>
+    <lang>sv</lang>
+    <lang>th</lang>
+    <lang>uk</lang>
+    <lang>zh_CN</lang>
+    <lang>zh_TW</lang>
+  </languages>
+
   <url type="homepage">https://www.dropbox.com</url>
 
   <launchable type="desktop-id">com.dropbox.Client.desktop</launchable>
