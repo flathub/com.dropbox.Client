@@ -24,6 +24,7 @@
   <name xml:lang="zh_CN">Dropbox</name>
   <name xml:lang="zh_TW">Dropbox</name>
   <name>Dropbox</name>
+  <name xml:lang="uz">Dropbox</name>
   <developer id="dropbox.com">
     <name translate="no">Dropbox</name>
   </developer>
@@ -42,9 +43,11 @@
   <summary xml:lang="zh_CN">从任何计算机访问您的文件</summary>
   <summary xml:lang="zh_TW">從任何電腦存取您的檔案</summary>
   <summary>Access your files from any computer</summary>
+  <summary xml:lang="uz">Fayllaringizga istalgan kompyuterdan kiring</summary>
 
   <description>
     <p>Need to safely store all of your important documents, photos, songs, and files? Easy! With this app you can use the internet to save everything that’s important to you. You can then access those files from any computer that has an internet connection. Use this service to backup your files, share photos or collaborate on a project by sharing a Dropbox folder with whomever you’d like. Create a free account and start saving and sharing today!</p>
+    <p xml:lang="uz">Barça muhim hujjatlaringiz, suratlaringiz, qöşiqlaringiz va fayllaringizni xavfsiz saqlamoqçimisiz? Bu juda oson! Uşbu ilova yordamida siz özingizga kerakli bölgan barça narsalarni internetda saqlaşingiz mumkin. Keyinçalik, internetga ulangan istalgan kompyuterdan uşbu fayllarga kirişingiz mumkin. Xizmatdan fayllaringizning zaxira nusxasini yaratiş, suratlarni ulaşiş yoki Dropbox jildini boşqalar bilan ulaşiş orqali biror loyiha ustida birga işlaş uçun foydalaning. Bepul akkaunt yarating va bugunoq fayllaringizni saqlaşni va ulaşişni boşlang!</p>
     <p xml:lang="ar">أتحتاج إلى تخزين الوثائق المهمة الخاصة بك، الصور،الأغانى، والملفات بأمان؟ بسهولة! فبهذا التطبيق يُمكنك إستخدام الإنترنت لحفظ كُلّ ماهوهام بالنسبة لك. بالتالي يُمكنك الوصول إلى هذه الملفات من أي كمبيوتر به إتصال بالإنترنت. إستخدم هذة الخدمة لعمل نسخة إحتياطية للملفات الخاصة بك، قُم بمشاركة الصور أوتَعاون في مشروع عن طريق تبادل مجلد دروبوكس مع من تُريد. قٌم بإنشاء حساب مجاني وإبدأ فى الحفظ والمشاركة اليوم!</p>
     <p xml:lang="bn">আপনার সকল গুরুত্বপূর্ণ নথিপত্র, ছবি, গান এবং ফাইলসমূহ নিরাপদে জমা করে রাখতে চান? পারবেন সহজে! এই এ্যাপের সাহায্যে আপনার সকল গুরুত্বপূর্ণ জিনিসপত্র ইন্টারনেটের মাধ্যমে জমা করে রাখতে পারবেন। তারপর আপনি সেসব ফাইলগুলোতে যে কোন কম্পিউটার থেকে প্রবেশ করতে পারবেন যদি সেখানে ইন্টারনেট সংযোগ থাকে। এই পরিসেবার মাধ্যমে আপনার ফাইল জমা করে রাখুন, ছবি ভাগাভাগি করুন অথবা যে কারো সাথে ড্রপবক্সের একটি ফোল্ডার ভাগাভাগি করে কোন প্রজেক্টে সাহায্য করুন। বিনামূল্যে একটি একাউন্ট তৈরি করুন এবং জমা আর ভাগাভাগি শুরু করুন আজই!</p>
     <p xml:lang="de">Willst du deine wichtigen Dokumente, Fotos, Musik und andere Dateien sicher abspeichern? Das ist leicht! Mit diesem Programm kannst du über das Internet alles Speichern. Du kannst dann von jedem Computer mit Internet-Zugang auf diese Dateien zugreifen. Dieser Dienst erlaubt Dateien zu sichern, Fotos zu teilen und mit anderen an Projekten zu arbeiten. Mit einem kostenlosen Zugang kann sofort loslegen.</p>
@@ -338,10 +341,12 @@
   <screenshots>
     <screenshot type="default">
       <caption>The Dropbox login page</caption>
+      <caption xml:lang="uz">Dropbox kiriş sahifasi</caption>
       <image type="source">https://github.com/flathub/com.dropbox.Client/raw/master/screenshots/C/login-page.png</image>
     </screenshot>
     <screenshot>
       <caption>A Dropbox folder displayed in a file manager</caption>
+      <caption xml:lang="uz">Fayl menejerida aks etgan Dropbox jildi</caption>
       <image type="source">https://github.com/flathub/com.dropbox.Client/raw/master/screenshots/C/nautilus.png</image>
     </screenshot>
   </screenshots>
