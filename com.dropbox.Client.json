@@ -87,9 +87,9 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86_64-282.4.9012.tar.gz",
-                    "sha256": "85caa447ea522d078547600497401d5882143c12659af202a1bd5d0dea6478dd",
-                    "size": 88975592,
+                    "url": "https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86_64-283.4.6250.tar.gz",
+                    "sha256": "aa5322da61b2b5d6934187df5a96da536b822806f7b8cf9658549628834202d7",
+                    "size": 88860781,
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "html",
